@@ -1,0 +1,161 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color:darksalmon;
+    color:white;
+}
+/*Estilos header*/
+header{
+    background:salmon;
+    color:white;
+    padding: 40px 20px;
+    text-align: center;
+    border-bottom: 5px solid;
+    position: relative;
+    overflow: hidden;
+    /*#B77466, #FFE1AF, #E2B59A, #957C62*/
+}
+header h1{
+    font-size: 2.5rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    margin-bottom: 10px;
+    position: relative;
+}
+.lead{
+    font-weight: bold;
+    font-size: large;
+    font-style: italic;
+}
+/*Estilo de la barra de navegación*/
+.navbar{
+    background-color: #fff;
+    padding: 0 20px;
+    border-bottom: 3px solid;
+}
+.navbar ul{
+    display: flex;
+    list-style: none;
+    justify-content: center;
+}
+.navbar li{
+    margin: 0;
+}
+.navbar a{
+    color:pink;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    display: block;
+    font-size: 1rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    padding: 15px 25px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    position: relative;
+}
+.navbar a:hover{
+    color:white;
+    background: rgba(255, 111, 176, 0.5);
+}
+.navbar a:hover::after{
+    width: 80px;
+}
+/*Estilos de post*/
+.post{
+    text-align: justify;
+    line-height: 1.6;
+    background-color:rgb(231, 133, 101);
+    color:white;
+    font-size: 1.1em;
+    margin: 0;
+}
+.post-header{
+    text-align: center;
+}
+#post-uno{
+    border-bottom: 3px solid;
+    border-color: white;
+}
+#post-uno img{
+    text-align: center;
+    margin: 25px 0;
+    max-width: 100%;
+    height: auto;
+    border: 4px solid;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+    transition: transform 0.3s ease;
+}
+#post-uno img:hover{
+    transform: scale(1.02);
+}
+.post-body table, th, td {
+    text-align: center;
+    border: 2px solid white;
+}
+.subtitulo{
+    color:white;
+    margin-bottom: 15px;
+    font-size: 1em;
+    text-transform: uppercase;
+}
+.subtitulo a{
+    color: white;
+    font-style: italic;
+    font-weight: bold;
+}
+#post-dos{
+    background-color:rgba(255, 87, 25, 0.505);
+}
+#post-dos img{
+    text-align: center;
+    margin: 25px 0;
+    max-width: 100%;
+    height: auto;
+    border: 4px solid;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+    transition: transform 0.3s ease;
+}
+#post-dos img:hover{
+    transform: scale(1.02);
+}
+#post-dos table img{
+    border-style: none;
+    border-radius: 0px;
+    height: 235px;
+}
+/*Estilo de media (tamaño de pantalla)*/
+@media (max-width:768px){
+    #contenedor{
+        margin: 10px;
+        border-radius: 0;
+    }
+    header h1{
+        font-size: 1.8rem;
+    }
+    .navbar ul{
+        flex-direction: column;
+    }
+    .navbar a{
+        text-align: center;
+        border-bottom: 1px solid #333;
+    }
+
+}
+
+@media(max-width:480px){
+    header{
+        padding: 25px 15px;
+    }
+    header h1{
+        font-size: 1.5rem;
+    }
+    .contenido h2{
+        font-size: 1.5rem;
+    }
+}
